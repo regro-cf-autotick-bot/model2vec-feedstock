@@ -1,5 +1,5 @@
 {% set name = "model2vec" %}
-{% set version = "0.10.0" %}
+{% set version = "0.13.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/model2vec-{{ version }}.tar.gz
-  sha256: 47119ef1f917b4da7a0010bf10c587c923639a6af4ea51cb2d424fc329d09d2f
+  sha256: 94e8f8a70d9a8cb525cd139306565ff4dae26ac1420f0d622f810575bcb9abc5
 
 build:
   noarch: python
